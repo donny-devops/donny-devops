@@ -66,12 +66,12 @@ DevOps Engineer • IT Solutions Developer • Agentic Systems Specialist - base
 ## 📡 Live Recent Activity
 
 <!-- RECENT_ACTIVITY:START -->
+- ⭐ **Starred repository** [`donny-devops/github-actions-templates`](https://github.com/donny-devops/github-actions-templates) &nbsp;·&nbsp; *`2026-11-28`*
+- ⭐ **Starred repository** [`aubepkg/aube`](https://github.com/aubepkg/aube) &nbsp;·&nbsp; *`2026-11-28`*
+- 🟢 **Assigned PR** #1 in [`world-unbound`](https://github.com/donny-devops/world-unbound) &nbsp;·&nbsp; *`2026-11-28`*
+- 🟢 **Opened PR** #1 in [`world-unbound`](https://github.com/donny-devops/world-unbound) &nbsp;·&nbsp; *`2026-11-28`*
+- 🌱 **Created branch** `hardening/sdk-input-guards` in [`pipefish-labs`](https://github.com/donny-devops/pipefish-labs) &nbsp;·&nbsp; *`2026-11-26`*
 - 🟣 **Merged PR** #206 in [`openclaw-revenue-engine`](https://github.com/donny-devops/openclaw-revenue-engine) &nbsp;·&nbsp; *`2026-11-28`*
-- 🟢 **Opened PR** #206 in [`openclaw-revenue-engine`](https://github.com/donny-devops/openclaw-revenue-engine) &nbsp;·&nbsp; *`2026-11-28`*
-- 🟢 **Assigned PR** #206 in [`openclaw-revenue-engine`](https://github.com/donny-devops/openclaw-revenue-engine) &nbsp;·&nbsp; *`2026-11-28`*
-- 🟢 **Opened PR** #1 in [`pipefish-cid`](https://github.com/donny-devops/pipefish-cid) &nbsp;·&nbsp; *`2026-11-28`*
-- 🟣 **Merged PR** #205 in [`openclaw-revenue-engine`](https://github.com/donny-devops/openclaw-revenue-engine) &nbsp;·&nbsp; *`2026-11-28`*
-- 🟢 **Assigned PR** #205 in [`openclaw-revenue-engine`](https://github.com/donny-devops/openclaw-revenue-engine) &nbsp;·&nbsp; *`2026-11-28`*
 <!-- RECENT_ACTIVITY:END -->
 
 ---
