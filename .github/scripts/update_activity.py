@@ -19,7 +19,7 @@ END_TAG = "<!-- RECENT_ACTIVITY:END -->"
 
 
 def fetch_events(username: str):
-    url = f"https://api.github.com/users/{username}/events/public"
+    url = f"https://api.github.com/users/{username}/events/public?per_page=100"
     headers = {
         "User-Agent": "Profile-Activity-Updater",
         "Accept": "application/vnd.github.v3+json",
