@@ -42,7 +42,8 @@ jobs:
                   owner: context.repo.owner,
                   repo: context.repo.repo,
                   issue_number: issue.number,
-                  state: "closed",
+                  state: "closed",  - name: Harden-Runner
+  uses: step-security/harden-runner@v2.24.1
                 });
               }
             }
