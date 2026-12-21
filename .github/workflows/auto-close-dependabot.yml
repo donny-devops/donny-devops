@@ -15,7 +15,7 @@ concurrency:
 jobs:
   autoclose:
     runs-on: ubuntu-latest
-    if: github.actor == 'dependabot[bot]' && github.event.pull_request.merged == true
+    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.event.pull_request.merged == true
 
     steps:
       - name: Harden runner
@@ -30,20 +30,21 @@ jobs:
         uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
         with:
           script: |
-            const issues = await github.rest.issues.listForRepo({
+            // Paginate: listForRepo returns only 30 items per page.
+            const issues = await github.paginate(github.rest.issues.listForRepo, {
               owner: context.repo.owner,
               repo: context.repo.repo,
               state: "open",
+              per_page: 100,
             });
 
-            for (const issue of issues.data) {
+            for (const issue of issues) {
               if (issue.title.toLowerCase().includes("dependabot")) {
                 await github.rest.issues.update({
                   owner: context.repo.owner,
                   repo: context.repo.repo,
                   issue_number: issue.number,
-                  state: "closed",  - name: Harden-Runner
-  uses: step-security/harden-runner@v2.24.1
+                  state: "closed",
                 });
               }
             }
