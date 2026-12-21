@@ -52,7 +52,7 @@
 <summary><b>💡 Tap to read more</b></summary>
 <br>
 
-DevOps Engineer • IT Solutions Developer • Agentic Systems Specialist - based in the **Miami–Ft. Lauderdale area**, building secure, autonomous infrastructure and scalable, compliant systems for the **Agentic AI era**.
+DevOps Engineer • IT Solutions Developer • Agentic Systems Specialist — based in the **Miami–Ft. Lauderdale area**, building secure, autonomous infrastructure and scalable, compliant systems for the **Agentic AI era**.
 
 - 🛡️ **Post-Quantum Cryptography** migration & hybrid cryptographic systems (ML-KEM / ML-DSA / SLH-DSA)
 - 🤖 **AgenticOps & Multi-Agent Orchestration** for autonomous operations
@@ -121,6 +121,22 @@ DevOps Engineer • IT Solutions Developer • Agentic Systems Specialist - base
 ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+
+---
+
+## 🌟 Featured Repositories
+
+<div align="center">
+  <a href="https://github.com/donny-devops/pipefish-labs">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=donny-devops&repo=pipefish-labs&theme=radical&hide_border=true" alt="pipefish-labs repository card" />
+  </a>
+  <a href="https://github.com/donny-devops/pipefish-recon">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=donny-devops&repo=pipefish-recon&theme=radical&hide_border=true" alt="pipefish-recon repository card" />
+  </a>
+  <a href="https://github.com/donny-devops/terraform-aws-modules">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=donny-devops&repo=terraform-aws-modules&theme=radical&hide_border=true" alt="terraform-aws-modules repository card" />
+  </a>
+</div>
 
 ---
 
