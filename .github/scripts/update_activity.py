@@ -143,7 +143,7 @@ def update_readme():
 
     if not pattern.search(content):
         print(f"Activity markers not found in {readme_path}", file=sys.stderr)
-        return False
+        sys.exit(1)
 
     events = fetch_events(USERNAME)
     if not events:
