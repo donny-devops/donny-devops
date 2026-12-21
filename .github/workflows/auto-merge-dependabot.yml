@@ -15,7 +15,9 @@ concurrency:
 jobs:
   automerge:
     runs-on: ubuntu-latest
-    if: github.actor == 'dependabot[bot]'
+    # Check both who triggered the run and who opened the PR, so a run that
+    # merely names dependabot as actor on someone else's PR is skipped.
+    if: github.actor == 'dependabot[bot]' && github.event.pull_request.user.login == 'dependabot[bot]'
 
     steps:
       - name: Harden runner

@@ -15,7 +15,7 @@ concurrency:
 jobs:
   autoclose:
     runs-on: ubuntu-latest
-    if: github.actor == 'dependabot[bot]' && github.event.pull_request.merged == true
+    if: github.event.pull_request.user.login == 'dependabot[bot]' && github.event.pull_request.merged == true
 
     steps:
       - name: Harden runner
@@ -42,8 +42,7 @@ jobs:
                   owner: context.repo.owner,
                   repo: context.repo.repo,
                   issue_number: issue.number,
-                  state: "closed",  - name: Harden-Runner
-  uses: step-security/harden-runner@v2.24.1
+                  state: "closed",
                 });
               }
             }
