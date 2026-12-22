@@ -55,5 +55,3 @@ jobs:
           else
             echo "No activity changes detected."
           fi
-- name: Harden-Runner
-  uses: step-security/harden-runner@v2.24.1
